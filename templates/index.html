@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>🎂 Happy Birthday Buinuiday 🎂</title>
+
+    <link rel="stylesheet" href="/static/style.css?v=final">
+
+    <script>
+        const GAME_CONFIG = {{ config | tojson }};
+    </script>
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+<canvas id="snow"></canvas>
+
+<audio id="bgSound" loop></audio>
+
+<header>
+    🎂 Happy Birthday Event 🎂
+    <div id="currentPlayer"></div>
+
+    <div id="soundControl">
+        <button id="soundToggle" onclick="toggleSound()">🔊</button>
+        <input id="volumeSlider" type="range" min="0" max="100" value="30">
+    </div>
+</header>
+
+<div id="leftPanel">
+
+    <div id="resultBox">
+        🎯 Kết quả: <span id="result">---</span>
+    </div>
+
+    <div id="leaderboard">
+        <h3>🏆 Leaderboard</h3>
+        <ul id="board"></ul>
+    </div>
+
+</div>
+
+<div id="login">
+    <input id="playerName" placeholder="Nhập tên người chơi">
+    <button onclick="startGame()">Bắt đầu</button>
+</div>
+
+<div class="wheel-container">
+    <div class="pointer">▼</div>
+    <canvas id="wheel" width="420" height="420"></canvas>
+</div>
+
+<div id="game" class="hidden">
+    <div class="info">
+        💰 <span id="money">0</span> $
+        &nbsp; | &nbsp;
+        🎯 <span id="turns">0</span> lượt
+    </div>
+
+    <div class="control">
+        <input id="bet" type="number" placeholder="Tiền cược đê">
+        <button id="spinBtn" onclick="spinWheel()">QUAY</button>
+    </div>
+</div>
+
+<script src="/static/main.js?v=3"></script>
+<script>
+    console.log("JS PATH:", "/static/main.js");
+</script>
+</body>
+</html>

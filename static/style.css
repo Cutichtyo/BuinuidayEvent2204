@@ -1,0 +1,224 @@
+/* =======================
+   GLOBAL
+======================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #fff9e6,
+        #fff3bf,
+        #ffe69c,
+        #ffe066
+    );
+    color: #6b5200;
+    text-align: center;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+    position: relative;
+    font-size: 36px;
+    font-weight: bold;
+    padding: 20px;
+    color: #8a6d00;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+#currentPlayer {
+    font-size: 18px;
+    margin-top: 6px;
+}
+
+/* =======================
+   SOUND CONTROL
+======================= */
+#soundControl {
+    position: absolute;
+    top: 22px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#soundToggle {
+    border: none;
+    background: rgba(255,255,255,0.9);
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.3);
+}
+
+#volumeSlider {
+    width: 90px;
+}
+
+/* =======================
+   LEFT PANEL
+======================= */
+#leftPanel {
+    position: fixed;
+    left: 30px;
+    top: 150px;
+    width: 240px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    z-index: 9999;
+}
+
+/* RESULT BOX */
+#resultBox {
+    background: rgba(255, 248, 214, 0.95);
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.25);
+}
+
+/* LEADERBOARD */
+#leaderboard {
+    background: rgba(255, 248, 214, 0.95);
+    padding: 16px;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.25);
+    text-align: left;
+}
+
+#leaderboard h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #8a6d00;
+}
+
+#leaderboard li {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+/* =======================
+   LOGIN
+======================= */
+#login {
+    margin-top: 20px;
+}
+
+#login input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ffd966;
+    border-radius: 6px;
+}
+
+#login button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #ffd966;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login button:hover {
+    background: #ffc107;
+}
+
+/* =======================
+   WHEEL
+======================= */
+.wheel-container {
+    position: relative;
+    width: 420px;
+    margin: 10px auto;
+}
+
+.pointer {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 44px;
+    color: #ffcc00;
+    text-shadow: 0 0 12px rgba(255, 193, 7, 0.7);
+    transition: opacity .3s;
+    z-index: 10;
+}
+
+canvas#wheel {
+    border-radius: 50%;
+    background: #fffdf2;
+    box-shadow: 0 0 30px rgba(255, 193, 7, 0.3);
+    transition: filter .3s, opacity .3s;
+}
+
+/* PREVIEW STATE */
+body:not(.started) canvas#wheel {
+    filter: blur(1px);
+    opacity: 0.7;
+}
+
+body:not(.started) .pointer {
+    opacity: 0.4;
+}
+
+/* =======================
+   GAME CONTROL
+======================= */
+.hidden {
+    display: none;
+}
+
+.info {
+    font-size: 18px;
+    margin: 10px;
+}
+
+.control input {
+    padding: 10px;
+    width: 140px;
+    border: 1px solid #ffd966;
+    border-radius: 6px;
+}
+
+.control button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #ffd966;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.control button:hover {
+    background: #ffc107;
+}
+
+/* =======================
+   SNOW CANVAS
+======================= */
+#snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* UI nổi trên tuyết */
+body > *:not(#snow) {
+    position: relative;
+    z-index: 5;
+}

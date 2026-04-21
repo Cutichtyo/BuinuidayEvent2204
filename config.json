@@ -1,0 +1,21 @@
+{
+  "start_money": 500,
+  "max_turns": 3,
+
+  "sectors": [
+    {"label": "x0", "weight": 3},
+    {"label": "x1", "weight": 3},
+    {"label": "x2", "weight": 2},
+    {"label": "x3", "weight": 1},
+    {"label": "x5", "weight": 1}
+  ],
+
+  "sound": {
+    "bg": "/static/sound/bg.mp3"
+  },
+
+  "supabase": {
+    "url": "https://jgpodjgybjnpctgtdfli.supabase.co",
+    "key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpncG9kamd5YmpucGN0Z3RkZmxpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY3NzQ2NTAsImV4cCI6MjA5MjM1MDY1MH0.Q5vK8CC_V2pcvsM0muSKFIjZ217VJFzTvwx4t7lmLQM"
+  }
+}
